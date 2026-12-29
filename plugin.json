@@ -1,0 +1,20 @@
+{
+  "name": "ai-room-meeting",
+  "displayName": "AI Room Meeting (LUCA × Claude × Codex × Aside)",
+  "version": "2.0.0",
+  "description": "Antigravity LUCA orchestrates Claude Code CLI, Codex CLI, and Aside Browser under JEV × Gemini Decision 2 governance for blind cross-review meetings, live war-room visualization, and 1-page infographic HTML+PDF executive reports.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "sunjongos",
+    "url": "https://github.com/sunjongos"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sunjongos/ai-room-meeting-for-antigravity"
+  },
+  "suggestedPrompts": [
+    "/ai-room-meeting 이 엑셀 원본이랑 보고서 초안 숫자 맞는지 회의실 돌려줘",
+    "/ai-room-meeting 실시간으로 보여줘: 이번 git 변경분에 버그나 보안 문제 없는지 클로드랑 코덱스 불러서 검수해",
+    "/ai-room-meeting 이 자료로 클로드·코덱스랑 나눠서 분석글, 발표 PPT 3장, 대시보드랑 PDF 최종보고서 만들어줘"
+  ]
+}

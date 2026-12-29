@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*token*.json
+*credential*
+*.pem
+*.key
+.판/
+AI회의실_결과/
+AI팀_결과/
+.DS_Store
+Thumbs.db
